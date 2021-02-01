@@ -87,8 +87,8 @@ Constructors
 | Name | Description |
 | --- | --- |
 | [PreviewRenderUtility()](constructor) | Creates an instance of the class |
-| [PreviewRenderUtility(bool renderFullScene)](constructor_bool) | TBA |
-| [PreviewRenderUtility(bool renderFullScene, bool pixelPerfect)](constructor_bool_bool) | TBA |
+| [PreviewRenderUtility(bool renderFullScene)](constructor/bool) | TBA |
+| [PreviewRenderUtility(bool renderFullScene, bool pixelPerfect)](constructor/bool_bool) | TBA |
 
 Public Methods
 ----------------

@@ -1,1 +1,1 @@
-[PreviewRenderUtility](PreviewRenderUtility)
+[PreviewRenderUtility](UnityEditor.PreviewRenderUtility)

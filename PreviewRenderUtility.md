@@ -87,7 +87,7 @@ public class PreviewRenderUtilityExample : EditorWindow
 | [BeginPreviewHDR](PreviewRenderUtility.BeginPreviewHDR) | TBA |
 | [BeginPreview](PreviewRenderUtility.BeginPreview) | Begin rendering context, with style for background |
 | [BeginPreviewHDR](PreviewRenderUtility.BeginPreviewHDR) | TBA |
-| [BeginStaticPreview](PreviewRenderUtility.BeginStaticPreview) | TBA |
+| [BeginStaticPreview](PreviewRenderUtility.BeginStaticPreview) | Begins rendering context to output a static Texture2D |
 | [BeginStaticPreviewHDR](PreviewRenderUtility.BeginStaticPreviewHDR) | TBA |
 | [Cleanup](PreviewRenderUtility.Cleanup) | Clean up the Utility. Call this OnDisable or suffer the consequences |
 | [EndAndDrawPreview](PreviewRenderUtility.EndAndDrawPreview) | Ends the rendering and draws the image on Rect |

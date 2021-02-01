@@ -77,11 +77,12 @@ Properties
 
 | Name | Description |
 | --- | --- |
-| [cameraFieldOfView](cameraFieldOfView) | TBA |
+| [cameraFieldOfView](PreviewRenderUtility/cameraFieldOfView) | TBA |
 | [camera](camera) | Camera of the virtual scene |
 | [ambientColor](ambientColor) | TBA |
 | [lights](lights) | TBA |
 
 Static Methods
 ----------------
+| Name | Description |
 |  [CreateLight](CreateLight) | TBA |

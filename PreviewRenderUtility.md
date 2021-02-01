@@ -1,18 +1,15 @@
 *class in UnityEditor*
 
-Description
------------
+### Description
 Used to render Assets to GUI or to Texture. It can be considered an advanced version of [`AssetPreview.GetAssetPreview(GameObject)`](https://docs.unity3d.com/ScriptReference/AssetPreview.GetAssetPreview.html). Providing a virtual scene you arrange and render objects in.
 
 
-Remarks
--------
+### Remarks
 It's important to call ```PreviewRenderUtility.Cleanup()``` is essential to keep it working for long periods of time. The instances will accumelate across compilations and after you hit 64 instances the utility will stop working and you have to restart the editor to continue.
 
 You need to clean up objects between renders.
 
-Example
--------
+### Example
 ```csharp
 using UnityEditor;
 using UnityEngine;
@@ -72,8 +69,7 @@ public class PreviewRenderUtilityExample : EditorWindow
 ```
 
 
-Properties
-----------
+### Properties
 | Name | Description |
 | --- | --- |
 | [cameraFieldOfView](cameraFieldOfView) | Shorthand for camera.fieldOfView* |
@@ -82,14 +78,12 @@ Properties
 | [lights](lights) | Read only collection of lights in the virtual scene* |
 
 
-Constructors
-------------
+### Constructors
 | Name | Description |
 | --- | --- |
 | [PreviewRenderUtility](constructor) | Creates an instance of the class |
 
-Public Methods
-----------------
+### Public Methods
 | Name | Description |
 | --- | --- |
 | [AddSingleGO(GameObject)](AddSingleGO) | Adds a GameObject to the virtual scene |
@@ -106,8 +100,7 @@ Public Methods
 | [Render(bool?, bool?)](Render) | Shortcut to Camera.render? |
 | [DrawMesh](DrawMesh) | TBA |
 
-Static Methods
-----------------
+### Static Methods
 | Name | Description |
 | --- | --- |
 | [CreateLight](CreateLight) | TBA |

@@ -68,7 +68,7 @@ public class PreviewRenderUtilityExample : EditorWindow
 ### Properties
 | Name | Description |
 | --- | --- |
-| [cameraFieldOfView](PreviewRenderUtility.cameraFieldOfView) | Shorthand for camera.fieldOfView |
+| [cameraFieldOfView](PreviewRenderUtility.cameraFieldOfView) | Shortcut for camera.fieldOfView |
 | [camera](PreviewRenderUtility.camera) | Camera of the virtual scene |
 | [ambientColor](PreviewRenderUtility.ambientColor) | Ambient color of the virtual scene |
 | [lights](PreviewRenderUtility.lights) | Read only collection of lights in the virtual scene |

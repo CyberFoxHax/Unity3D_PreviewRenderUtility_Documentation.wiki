@@ -5,7 +5,7 @@ Used to render Assets to GUI or to Texture. It can be considered an advanced ver
 
 
 ### Remarks
-It's important to call ```PreviewRenderUtility.Cleanup()``` is essential to keep it working for long periods of time. The instances will accumulate across compilations and after you hit 64 instances the utility will stop working and you have to restart the editor to continue.
+It's important to call [`PreviewRenderUtility.Cleanup()`](Cleanup) is essential to keep it working for long periods of time. The instances will accumulate across compilations and after you hit 64 instances the utility will stop working and you have to restart the editor to continue.
 
 You need to clean up objects between renders.
 

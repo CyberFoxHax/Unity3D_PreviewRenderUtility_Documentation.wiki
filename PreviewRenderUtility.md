@@ -86,18 +86,18 @@ public class PreviewRenderUtilityExample : EditorWindow
 ### Public Methods
 | Name | Description |
 | --- | --- |
-| [AddSingleGO(GameObject)](AddSingleGO) | Adds a GameObject to the virtual scene |
-| [BeginPreviewHDR(Rect, GUIStyle)](BeginPreviewHDR) | TBA |
-| [BeginPreview(Rect, GUIStyle)](BeginPreview) | Begin rendering context, with style for background |
-| [BeginPreviewHDR(Rect)](BeginPreviewHDR) | TBA |
-| [BeginStaticPreview(Rect)](BeginStaticPreview) | TBA |
-| [BeginStaticPreviewHDR(Rect)](BeginStaticPreviewHDR) | TBA |
+| [AddSingleGO](AddSingleGO) | Adds a GameObject to the virtual scene |
+| [BeginPreviewHDR](BeginPreviewHDR) | TBA |
+| [BeginPreview](BeginPreview) | Begin rendering context, with style for background |
+| [BeginPreviewHDR](BeginPreviewHDR) | TBA |
+| [BeginStaticPreview](BeginStaticPreview) | TBA |
+| [BeginStaticPreviewHDR](BeginStaticPreviewHDR) | TBA |
 | [Cleanup](Cleanup) | Clean up the Utility. Call this OnDisable or suffer the consequences |
-| [EndAndDrawPreview(Rect)](EndAndDrawPreview) | Ends the rendering and draws the image on Rect |
-| [EndPreview()](EndPreview) | Ends the rendering context and returns the RenderTexture |
-| [EndStaticPreview()](EndStaticPreview) | Ends the rendering context and returns the Texture2D |
-| [GetScaleFactor(width, height)](GetScaleFactor) | TBA |
-| [InstantiatePrefabInScene(GameObject)](InstantiatePrefabInScene) | Instanite the GameObject and return the instance |
+| [EndAndDrawPreview](EndAndDrawPreview) | Ends the rendering and draws the image on Rect |
+| [EndPreview](EndPreview) | Ends the rendering context and returns the RenderTexture |
+| [EndStaticPreview](EndStaticPreview) | Ends the rendering context and returns the Texture2D |
+| [GetScaleFactor](GetScaleFactor) | TBA |
+| [InstantiatePrefabInScene](InstantiatePrefabInScene) | Instanite the GameObject and return the instance |
 | [Render](Render) | Shortcut to Camera.render? |
 | [DrawMesh](DrawMesh) | TBA |
 

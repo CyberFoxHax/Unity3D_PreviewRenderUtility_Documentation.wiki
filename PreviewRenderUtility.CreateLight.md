@@ -1,7 +1,7 @@
 public static CreateLight();
 
 ### Description
-Creates a new light object and returns the GameObject use with together with [AddSingleGO](AddSingleGO)
+Creates a new light object and returns the GameObject use with together with [AddSingleGO](PreviewRenderUtility.AddSingleGO)
 
 ### Example
 ```csharp

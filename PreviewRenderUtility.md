@@ -53,7 +53,7 @@ public class PreviewRenderUtilityExample : EditorWindow
         return (RenderTexture)_previewRenderUtility.EndPreview();
     }
 
-    public void OnGUI() {
+    private void OnGUI() {
         if (_previewRenderUtility != null || _outputTexture != null)
             GUI.DrawTexture(new Rect(0,0, 300, 300), _outputTexture);
     }

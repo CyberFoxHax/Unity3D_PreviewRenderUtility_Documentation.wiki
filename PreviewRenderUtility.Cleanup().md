@@ -1,3 +1,5 @@
+public void Cleanup();
+
 Description
 -----------
 Call this function to avoid memory leaks. You should call it on OnDisable() and before overwriting a new one.

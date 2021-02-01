@@ -20,6 +20,4 @@ no effect
 
 public PreviewRenderUtility(bool renderFullScene, bool pixelPerfect)
 ### Description
-```csharp
-m_pixelPerfect = pixelPerfect
-```
+TBA

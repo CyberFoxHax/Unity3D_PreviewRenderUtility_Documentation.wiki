@@ -5,7 +5,7 @@ Used to render Assets to GUI or to Texture. It can be considered an advanced ver
 
 
 ### Remarks
-It's important to call [`PreviewRenderUtility.Cleanup()`](Cleanup) is essential to keep it working for long periods of time. The instances will accumulate across compilations and after you hit 64 instances the utility will stop working and you have to restart the editor to continue.
+It's important to call [`PreviewRenderUtility.Cleanup()`](PreviewRenderUtility.Cleanup) is essential to keep it working for long periods of time. The instances will accumulate across compilations and after you hit 64 instances the utility will stop working and you have to restart the editor to continue.
 
 You need to clean up objects between renders.
 
@@ -68,36 +68,36 @@ public class PreviewRenderUtilityExample : EditorWindow
 ### Properties
 | Name | Description |
 | --- | --- |
-| [cameraFieldOfView](cameraFieldOfView) | Shorthand for camera.fieldOfView |
-| [camera](camera) | Camera of the virtual scene |
-| [ambientColor](ambientColor) | Ambient color of the virtual scene |
-| [lights](lights) | Read only collection of lights in the virtual scene |
+| [cameraFieldOfView](PreviewRenderUtility.cameraFieldOfView) | Shorthand for camera.fieldOfView |
+| [camera](PreviewRenderUtility.camera) | Camera of the virtual scene |
+| [ambientColor](PreviewRenderUtility.ambientColor) | Ambient color of the virtual scene |
+| [lights](PreviewRenderUtility.lights) | Read only collection of lights in the virtual scene |
 
 
 ### Constructors
 | Name | Description |
 | --- | --- |
-| [PreviewRenderUtility](constructor) | Creates an instance of the class |
+| [PreviewRenderUtility](PreviewRenderUtility.Constructor) | Creates an instance of the class |
 
 ### Public Methods
 | Name | Description |
 | --- | --- |
 | [AddSingleGO](PreviewRenderUtility.AddSingleGO) | Adds a GameObject to the virtual scene |
-| [BeginPreviewHDR](BeginPreviewHDR) | TBA |
-| [BeginPreview](BeginPreview) | Begin rendering context, with style for background |
-| [BeginPreviewHDR](BeginPreviewHDR) | TBA |
-| [BeginStaticPreview](BeginStaticPreview) | TBA |
-| [BeginStaticPreviewHDR](BeginStaticPreviewHDR) | TBA |
-| [Cleanup](Cleanup) | Clean up the Utility. Call this OnDisable or suffer the consequences |
-| [EndAndDrawPreview](EndAndDrawPreview) | Ends the rendering and draws the image on Rect |
-| [EndPreview](EndPreview) | Ends the rendering context and returns the RenderTexture |
-| [EndStaticPreview](EndStaticPreview) | Ends the rendering context and returns the Texture2D |
-| [GetScaleFactor](GetScaleFactor) | TBA |
-| [InstantiatePrefabInScene](InstantiatePrefabInScene) | Instanite the GameObject and return the instance |
-| [Render](Render) | Camera.Render() with extras |
-| [DrawMesh](DrawMesh) | TBA |
+| [BeginPreviewHDR](PreviewRenderUtility.BeginPreviewHDR) | TBA |
+| [BeginPreview](PreviewRenderUtility.BeginPreview) | Begin rendering context, with style for background |
+| [BeginPreviewHDR](PreviewRenderUtility.BeginPreviewHDR) | TBA |
+| [BeginStaticPreview](PreviewRenderUtility.BeginStaticPreview) | TBA |
+| [BeginStaticPreviewHDR](PreviewRenderUtility.BeginStaticPreviewHDR) | TBA |
+| [Cleanup](PreviewRenderUtility.Cleanup) | Clean up the Utility. Call this OnDisable or suffer the consequences |
+| [EndAndDrawPreview](PreviewRenderUtility.EndAndDrawPreview) | Ends the rendering and draws the image on Rect |
+| [EndPreview](PreviewRenderUtility.EndPreview) | Ends the rendering context and returns the RenderTexture |
+| [EndStaticPreview](PreviewRenderUtility.EndStaticPreview) | Ends the rendering context and returns the Texture2D |
+| [GetScaleFactor](PreviewRenderUtility.GetScaleFactor) | TBA |
+| [InstantiatePrefabInScene](PreviewRenderUtility.InstantiatePrefabInScene) | Instanite the GameObject and return the instance |
+| [Render](PreviewRenderUtility.Render) | Camera.Render() with extras |
+| [DrawMesh](PreviewRenderUtility.DrawMesh) | TBA |
 
 ### Static Methods
 | Name | Description |
 | --- | --- |
-| [CreateLight](CreateLight) | Creates a GameObject with a light component attached |
+| [CreateLight](PreviewRenderUtility.CreateLight) | Creates a GameObject with a light component attached |

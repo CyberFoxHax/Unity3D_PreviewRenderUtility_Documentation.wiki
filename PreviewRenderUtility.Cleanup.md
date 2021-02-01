@@ -1,4 +1,4 @@
-`public void Cleanup();`
+public void Cleanup();
 
 Description
 -----------

@@ -1,4 +1,4 @@
-*class in UnityEditor*
+*class in UnityEditor* [Source](https://github.com/Unity-Technologies/UnityCsReference/blob/master/Editor/Mono/Inspector/PreviewRenderUtility.cs)
 
 ### Description
 Used to render Assets to GUI or to Texture. It can be considered an advanced version of [`AssetPreview.GetAssetPreview(GameObject)`](https://docs.unity3d.com/ScriptReference/AssetPreview.GetAssetPreview.html). Providing a virtual scene you arrange and render objects in.

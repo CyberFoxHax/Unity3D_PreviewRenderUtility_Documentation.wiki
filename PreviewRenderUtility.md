@@ -5,7 +5,7 @@ Used to render Assets to GUI or to Texture. It can be considered an advanced ver
 
 
 ### Remarks
-It's important to call ```PreviewRenderUtility.Cleanup()``` is essential to keep it working for long periods of time. The instances will accumelate across compilations and after you hit 64 instances the utility will stop working and you have to restart the editor to continue.
+It's important to call ```PreviewRenderUtility.Cleanup()``` is essential to keep it working for long periods of time. The instances will accumulate across compilations and after you hit 64 instances the utility will stop working and you have to restart the editor to continue.
 
 You need to clean up objects between renders.
 
@@ -72,10 +72,10 @@ public class PreviewRenderUtilityExample : EditorWindow
 ### Properties
 | Name | Description |
 | --- | --- |
-| [cameraFieldOfView](cameraFieldOfView) | Shorthand for camera.fieldOfView* |
+| [cameraFieldOfView](cameraFieldOfView) | Shorthand for camera.fieldOfView |
 | [camera](camera) | Camera of the virtual scene |
-| [ambientColor](ambientColor) | Ambient color of the virtual scene* |
-| [lights](lights) | Read only collection of lights in the virtual scene* |
+| [ambientColor](ambientColor) | Ambient color of the virtual scene |
+| [lights](lights) | Read only collection of lights in the virtual scene |
 
 
 ### Constructors
@@ -92,12 +92,13 @@ public class PreviewRenderUtilityExample : EditorWindow
 | [BeginPreviewHDR(Rect)](BeginPreviewHDR) | TBA |
 | [BeginStaticPreview(Rect)](BeginStaticPreview) | TBA |
 | [BeginStaticPreviewHDR(Rect)](BeginStaticPreviewHDR) | TBA |
+| [Cleanup](Cleanup) | Clean up the Utility. Call this OnDisable or suffer the consequences |
 | [EndAndDrawPreview(Rect)](EndAndDrawPreview) | Ends the rendering and draws the image on Rect |
 | [EndPreview()](EndPreview) | Ends the rendering context and returns the RenderTexture |
 | [EndStaticPreview()](EndStaticPreview) | Ends the rendering context and returns the Texture2D |
 | [GetScaleFactor(width, height)](GetScaleFactor) | TBA |
 | [InstantiatePrefabInScene(GameObject)](InstantiatePrefabInScene) | Instanite the GameObject and return the instance |
-| [Render(bool?, bool?)](Render) | Shortcut to Camera.render? |
+| [Render](Render) | Shortcut to Camera.render? |
 | [DrawMesh](DrawMesh) | TBA |
 
 ### Static Methods

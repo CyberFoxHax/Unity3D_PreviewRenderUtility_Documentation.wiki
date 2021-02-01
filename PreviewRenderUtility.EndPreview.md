@@ -3,7 +3,7 @@ public Texture EndPreview();
 ### Description
 Renders out the preview image and returns the RenderTexture. The Texture is shared and meant for realtime rendering. 
 
-If you want to render out a static image look at [EndStaticPreview](PreviewRenderUtility.EndStaticPreview) or copy the RenderTexture pixels to another texture.
+If you want to render out a static image look at [EndStaticPreview](PreviewRenderUtility.EndStaticPreview) instead of trying to copy the RenderTexture.
 
 ### Example
 ```csharp

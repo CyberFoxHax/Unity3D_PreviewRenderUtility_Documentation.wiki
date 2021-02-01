@@ -74,16 +74,42 @@ public class PreviewRenderUtilityExample : EditorWindow
 
 Properties
 ----------
-
 | Name | Description |
 | --- | --- |
-| [cameraFieldOfView](cameraFieldOfView) | TBA |
+| [cameraFieldOfView](cameraFieldOfView) | Shorthand for camera.fieldOfView* |
 | [camera](camera) | Camera of the virtual scene |
-| [ambientColor](ambientColor) | TBA |
-| [lights](lights) | TBA |
+| [ambientColor](ambientColor) | Ambient color of the virtual scene* |
+| [lights](lights) | Read only collection of lights in the virtual scene* |
+
+
+Constructors
+------------
+| Name | Description |
+| --- | --- |
+| [PreviewRenderUtility()](constructor) | Creates an instance of the class |
+| [PreviewRenderUtility(bool renderFullScene)](constructor_bool) | TBA |
+| [PreviewRenderUtility(bool renderFullScene, bool pixelPerfect)](constructor_bool_bool) | TBA |
+
+Public Methods
+----------------
+| Name | Description |
+| --- | --- |
+| [AddSingleGO(GameObject)](AddSingleGO) | Adds a GameObject to the virtual scene |
+| [BeginPreviewHDR(Rect, GUIStyle)](BeginPreviewHDR) | TBA |
+| [BeginPreview(Rect, GUIStyle)](BeginPreview) | Begin rendering context, with style for background |
+| [BeginPreviewHDR(Rect)](BeginPreviewHDR) | TBA |
+| [BeginStaticPreview(Rect)](BeginStaticPreview) | TBA |
+| [BeginStaticPreviewHDR(Rect)](BeginStaticPreviewHDR) | TBA |
+| [EndAndDrawPreview(Rect)](EndAndDrawPreview) | Ends the rendering and draws the image on Rect |
+| [EndPreview()](EndPreview) | Ends the rendering context and returns the RenderTexture |
+| [EndStaticPreview()](EndStaticPreview) | Ends the rendering context and returns the Texture2D |
+| [GetScaleFactor(width, height)](GetScaleFactor) | TBA |
+| [InstantiatePrefabInScene(GameObject)](InstantiatePrefabInScene) | Instanite the GameObject and return the instance |
+| [Render(bool?, bool?)](Render) | Shortcut to Camera.render? |
+| [DrawMesh](DrawMesh) | TBA |
 
 Static Methods
 ----------------
 | Name | Description |
 | --- | --- |
-|  [CreateLight](CreateLight) | TBA |
+| [CreateLight](CreateLight) | TBA |

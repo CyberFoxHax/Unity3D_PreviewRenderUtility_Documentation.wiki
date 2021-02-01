@@ -61,10 +61,6 @@ public class PreviewRenderUtilityExample : EditorWindow
     private void OnDisable() {
         _previewRenderUtility.Cleanup();
     }
-
-    ~PreviewRenderUtilityExample() {
-        _previewRenderUtility.Cleanup();
-    }
 }
 ```
 

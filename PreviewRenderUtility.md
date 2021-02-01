@@ -94,7 +94,7 @@ public class PreviewRenderUtilityExample : EditorWindow
 | [EndStaticPreview](EndStaticPreview) | Ends the rendering context and returns the Texture2D |
 | [GetScaleFactor](GetScaleFactor) | TBA |
 | [InstantiatePrefabInScene](InstantiatePrefabInScene) | Instanite the GameObject and return the instance |
-| [Render](Render) | Shortcut to Camera.render? |
+| [Render](Render) | Camera.render with extras |
 | [DrawMesh](DrawMesh) | TBA |
 
 ### Static Methods

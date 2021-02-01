@@ -71,3 +71,17 @@ public class PreviewRenderUtilityExample : EditorWindow
 }
 ```
 
+
+Properties
+----------
+
+| Name | Description |
+| --- | --- |
+| [cameraFieldOfView](cameraFieldOfView) | TBA |
+| [camera](camera) | Camera of the virtual scene |
+| [ambientColor](ambientColor) | TBA |
+| [lights](lights) | TBA |
+
+Static Methods
+----------------
+|  [CreateLight](CreateLight) | TBA |

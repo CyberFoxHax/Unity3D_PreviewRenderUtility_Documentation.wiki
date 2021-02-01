@@ -1,7 +1,7 @@
 public PreviewRenderUtility()
 ### Description
 
-Primary contructor Creates 2 DirectionalLights 
+Primary contructor. Creates 2 DirectionalLights 
 | Index | Color | Euler Rotation
 | -- | -- | -- |
 | 0 | #C4C4C4 | { 0, 0, 0 } |

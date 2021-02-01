@@ -77,7 +77,7 @@ Properties
 
 | Name | Description |
 | --- | --- |
-| [cameraFieldOfView](PreviewRenderUtility/cameraFieldOfView) | TBA |
+| [cameraFieldOfView](cameraFieldOfView) | TBA |
 | [camera](camera) | Camera of the virtual scene |
 | [ambientColor](ambientColor) | TBA |
 | [lights](lights) | TBA |
@@ -85,4 +85,5 @@ Properties
 Static Methods
 ----------------
 | Name | Description |
+| --- | --- |
 |  [CreateLight](CreateLight) | TBA |

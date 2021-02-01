@@ -16,7 +16,7 @@ using UnityEngine;
 
 public class PreviewRenderUtilityExample : EditorWindow
 {
-    [MenuItem("Window/PreviewExampleInspector")]
+    [MenuItem("Window/PreviewRenderUtilityExample")]
     private static void CreateWindow() {
         var win = GetWindow<PreviewRenderUtilityExample>();
         win.Show();

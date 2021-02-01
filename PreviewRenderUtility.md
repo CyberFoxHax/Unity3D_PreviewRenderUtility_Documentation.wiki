@@ -100,4 +100,4 @@ public class PreviewRenderUtilityExample : EditorWindow
 ### Static Methods
 | Name | Description |
 | --- | --- |
-| [CreateLight](CreateLight) | TBA |
+| [CreateLight](CreateLight) | Creates a GameObject with a light component attached |

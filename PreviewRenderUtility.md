@@ -82,7 +82,7 @@ public class PreviewRenderUtilityExample : EditorWindow
 ### Public Methods
 | Name | Description |
 | --- | --- |
-| [AddSingleGO](AddSingleGO) | Adds a GameObject to the virtual scene |
+| [AddSingleGO](PreviewRenderUtility.AddSingleGO) | Adds a GameObject to the virtual scene |
 | [BeginPreviewHDR](BeginPreviewHDR) | TBA |
 | [BeginPreview](BeginPreview) | Begin rendering context, with style for background |
 | [BeginPreviewHDR](BeginPreviewHDR) | TBA |

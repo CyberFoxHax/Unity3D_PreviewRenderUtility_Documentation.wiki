@@ -1,7 +1,7 @@
 public void BeginPreview(Rect r, GUIStyle previewBackground);
 
 ### Description
-Begin rendering context. Rect X and Y is ignored and only size is used for preview resolution. Finish with [EndPreview](PreviewRenderUtility.EndPreview)
+Begin rendering context. Rect X and Y is ignored and only Width and Height is used for preview resolution. Finish with [EndPreview](PreviewRenderUtility.EndPreview)
 
 This is the RenderTexture context. If you want a static Texture2D. See [BeginStaticPreview](PreviewRenderUtility.BeginStaticPreview)
 

@@ -4,8 +4,9 @@ PreviewRenderUtility
 
 Description
 -----------
-Class used to render Assets to GUI or to Texture. Advanced version of 
-[``AssetPreview.GetAssetPreview(GameObject)``](https://docs.unity3d.com/ScriptReference/AssetPreview.GetAssetPreview.html)
+Class used to render Assets to GUI or to Texture. It can be considered an advanced version of `AssetPreview.GetAssetPreview(GameObject)`__. Providing a virtual scene you arrange and render objects in.
+
+__ https://docs.unity3d.com/ScriptReference/AssetPreview.GetAssetPreview.html
 
 Remarks
 -------

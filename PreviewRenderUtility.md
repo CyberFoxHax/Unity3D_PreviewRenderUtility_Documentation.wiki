@@ -10,6 +10,7 @@ It's important to call [`PreviewRenderUtility.Cleanup()`](PreviewRenderUtility.C
 You need to clean up GameObjects by yourself if you plan on doing multiple renders. 
 
 ### Example
+Draws a cube to a RenderTexture and displays it OnGUI
 ```csharp
 using UnityEditor;
 using UnityEngine;

@@ -9,6 +9,8 @@ Remarks
 -------
 It's important to call ```PreviewRenderUtility.Cleanup()``` is essential to keep it working for long periods of time. The instances will accumelate across compilations and after you hit 64 instances the utility will stop working and you have to restart the editor to continue.
 
+You need to clean up objects between renders.
+
 Example
 -------
 ```csharp

@@ -3,6 +3,8 @@ public static CreateLight();
 ### Description
 Creates a new light object and returns the GameObject use with [`AddSingleGO`](PreviewRenderUtility.AddSingleGO)
 
+This method is also used to create the default lights.
+
 ### Example
 ```csharp
 var light = PreviewRenderUtility.CreateLight();

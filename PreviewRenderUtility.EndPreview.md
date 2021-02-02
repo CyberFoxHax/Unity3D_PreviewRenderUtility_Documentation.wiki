@@ -1,7 +1,8 @@
 public Texture EndPreview();
 
 ### Description
-Renders out the preview image and returns the RenderTexture. The Texture is shared and meant for realtime rendering. 
+Renders out the preview image and returns the [EndPreview](PreviewRenderUtility.EndPreview)
+. The Texture is meant for real-time rendering. 
 
 If you want to render out a static image look at [EndStaticPreview](PreviewRenderUtility.EndStaticPreview) instead of trying to copy the RenderTexture.
 

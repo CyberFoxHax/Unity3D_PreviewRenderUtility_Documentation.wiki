@@ -1,7 +1,7 @@
 public Texture EndPreview();
 
 ### Description
-Renders out the preview image and returns the [EndPreview](PreviewRenderUtility.EndPreview)
+Renders out the preview image and returns the [RenderTexture](https://docs.unity3d.com/ScriptReference/RenderTexture.html)
 . The Texture is meant for real-time rendering. 
 
 If you want to render out a static image look at [EndStaticPreview](PreviewRenderUtility.EndStaticPreview) instead of trying to copy the RenderTexture.

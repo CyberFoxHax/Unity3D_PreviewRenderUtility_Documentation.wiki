@@ -5,7 +5,7 @@ Used to render Assets to GUI or to Texture. It can be considered an advanced ver
 
 
 ### Remarks
-It's important to call [`PreviewRenderUtility.Cleanup()`](PreviewRenderUtility.Cleanup) is essential to keep it working for long periods of time. The instances will accumulate across compilations and after you hit 64 instances the utility will stop working and you have to restart the editor to continue. (You will get "Preview scene could not be created" errors and the object is never initialized)
+It's important to call [`PreviewRenderUtility.Cleanup()`](PreviewRenderUtility.Cleanup) is essential to keep it working for long periods of time. The instances will accumulate across compilations and after you hit 64 instances the utility will stop working and you have to restart the editor to continue. (You will get "Preview scene could not be created" errors and the object is never initialized). You only ever need to use 1 instance.
 
 You need to clean up your GameObjects by yourself if you plan on doing multiple renders. 
 

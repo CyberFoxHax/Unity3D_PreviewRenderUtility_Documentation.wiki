@@ -1,7 +1,7 @@
 public void BeginStaticPreview(Rect r);
 
 ### Description
-Begins a preview context to render to Texture2D.
+Begins a preview context to render to [Texture2D](https://docs.unity3d.com/ScriptReference/Texture2D.html).
 Rect r defines the resolution of the texture, the X and Y properties are ignored and only Width and Height are used for the preview resolution.
 Finish with [EndStaticPreview](PreviewRenderUtility.EndStaticPreview)
 

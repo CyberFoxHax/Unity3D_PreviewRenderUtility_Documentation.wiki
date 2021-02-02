@@ -1,7 +1,7 @@
 public Texture2D EndStaticPreview();
 
 ### Description
-Renders out the preview image and returns the Texture2D.
+Closes the context and returns the Texture2D.
 
 ### Example
 ```csharp

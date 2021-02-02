@@ -5,7 +5,7 @@ Begin rendering context. Rect X and Y is ignored and only Width and Height is us
 
 This is the RenderTexture context. If you want a static Texture2D. See [BeginStaticPreview](PreviewRenderUtility.BeginStaticPreview)
 
-You can use `_previewRenderUtility.camera.backgroundColor` to change the background color of the scene.
+You can use `_previewRenderUtility.camera.backgroundColor` to change the background color of the scene. Note, you need to set the backgroundColor before calling `BeginPreview`.
 
 ### Example
 ```csharp

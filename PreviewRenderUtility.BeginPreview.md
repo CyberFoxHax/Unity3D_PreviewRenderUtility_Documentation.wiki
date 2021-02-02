@@ -9,8 +9,6 @@ You can use `_previewRenderUtility.camera.backgroundColor` to change the backgro
 
 ### Example
 ```csharp
+_previewRenderUtility.camera.backgroundColor = Color.red;
 _previewRenderUtility.BeginPreview(new Rect(0, 0, 128, 128), GUIStyle.none);
 ```
-
-### Doc TBA
-Verify previewBackground whether works parameters or not.
